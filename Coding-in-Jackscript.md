@@ -1,6 +1,6 @@
 coding in jackscript is a carbon copy of brainfuck ex dee, but here is the sgit
 
-| Instruction | Description | Brainfuck equivalent 
+| Instruction | Description | Brainfuck equivalent |
 | --- | --- |
 | `jack` | increment data pointer | > |
 | `Jack` | decrement data pointer | < |
