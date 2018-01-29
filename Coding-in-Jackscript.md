@@ -10,3 +10,7 @@ coding in jackscript is a carbon copy of brainfuck ex dee, but here is the sgit
 | `JACk` | ask you for an ascii char | `,` |
 | `JAck` | start of a loop | `[` |
 | `jaCK` | end of a loop | `]` |
+
+### how LOOps work
+
+it loops until when it goes back to the `JAck` it chucks an oFRick abort because data at current pos == 0 == true
